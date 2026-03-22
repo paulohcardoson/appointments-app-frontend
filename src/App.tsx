@@ -11,6 +11,7 @@ import { DashboardHome } from './pages/DashboardHome';
 import { Patients } from './pages/Patients';
 import { Appointments } from './pages/Appointments';
 import { ProtectedRoute } from './components/ProtectedRoute';
+import { ConfirmAppointment } from './pages/ConfirmAppointment';
 import { useAuthStore } from './store/useAuthStore';
 import { api } from './lib/api';
 
@@ -20,6 +21,10 @@ const router = createBrowserRouter([
   {
     path: '/login',
     element: <Login />,
+  },
+  {
+    path: '/appointments/confirm',
+    element: <ConfirmAppointment />,
   },
   {
     path: '/',
